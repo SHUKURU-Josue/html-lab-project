@@ -1,0 +1,130 @@
+What Is JavaScript, and How Does It Work with HTML and CSS?
+JavaScript is a powerful programming language that brings *interactivity* and *dynamic behavior* to websites.
+
+While HTML and CSS are markup languages used to structure content and style elements on a page, JavaScript goes beyond those by enabling more complex functionality, such as handling user input, animating elements, and even building full web applications
+-------------------------------------------------
+DATATYPE IN JS
+------------------------------------
+>number
+>string
+>boolean
+>undefined ,, when you declare variable and you don't signed it to value 
+>null
+>object
+>symbol
+>big int
+
+"let" is keyword used to declare variable in JS 
+Here's an example of using let to declare a variable called age:
+
+JavaScript as a Dynamically Typed Language
+JavaScript is a dynamically typed language, which means that you don't have to specify the data type of a variable when you declare it. The JavaScript engine automatically determines the data type based on the value assigned to the variable.
+
+let age;
+-------------------------------------------------------------
+NOTE: console.log()  is a function that outputs(logged) information to the console, which is a part of your web browser used for debugging code. You will learn more about console.log()
+
+eg:
+let age;
+JAVA AS A DYNAMICALLY TYPED LANGUAGE
+_______________________________________________
+JavaScript is a dynamically typed language, which means that you don't have to specify the data type of a variable when you declare it. The JavaScript engine automatically determines the data type based on the value assigned to the variable.
+console.log(age);
+------------------------------------------------------------
+VARIABLE NAMING CONVENTION
+_____________________________________________________________
+it advised that the name of variable should be describing what will be inserted in it 
+
+This is why it's important to stick with a consistent naming convention like camelCase. camelCase is where the first word is all lowercase and each subsequent word starts with an uppercase letter.
+
+Here is an example of using the camelCase naming convention for a variable:
+
+let thisIsCamelCase;
+let anotherExampleVariable;
+let freeCodeCampStudents;
+
+_____________________________________________________________
+lab
+-------------------------------------------------------
+console.log("Hi there!");
+console.log("I am excited to talk to you.");
+let bot;
+bot = "teacherBot";
+
+let botLocation = "the universe";
+
+console.log("Allow me to introduce myself.");
+
+const botIntroduction = "My name is " + bot + ".";
+console.log(botIntroduction);
+
+const botLocationSentence = "I live in " + botLocation + ".";
+console.log(botLocationSentence);
+
+bot = "professorBot";
+
+const nicknameIntroduction = "My nickname is " + bot + ".";
+console.log(nicknameIntroduction);
+
+bot = "awesomeTeacherBot";
+
+const newNicknameGreeting = "I love my nickname but I wish people would call me " + bot + ".";
+console.log(newNicknameGreeting);
+
+const favoriteSubject = "Computer Science";
+
+const favoriteSubjectSentence = "My favorite subject is " + favoriteSubject + ".";
+console.log(favoriteSubjectSentence);
+
+console.log ("Well, it was nice to talk to you. Have a nice day!")
+
+
+
+escape line and new line ( \  )
+  
+
+
+ template literals (` ...  `)               `:backticks
+____________________________________
+.In JavaScript, template literals are a powerful and flexible way to work with strings. Unlike regular strings, which use single (') or double (") quotes, template literals are defined with backticks (`).
+
+..They allow for easier string manipulation, including embedding variables directly inside a string, a feature known as string interpolation.
+
+...Template literals make it easier to create strings that span multiple lines or include expressions (like variables or even JavaScript code) directly within the string.
+
+example:
+	const name = "Alice";
+	const greeting = `Hello, ${name}!`;
+
+	console.log(greeting);
+
+   NB: .String interpolation allows you to embed variables and expressions inside a string. This is a significant improvement over the older method, where you would concatenate strings and variables using the + operator.
+
+ 	..Another great feature of template literals is that they support multiline strings. With regular strings,		 you would need to use escape characters (\n) to create new lines. With template literals, you can simply 	write the string across multiple lines, and the formatting is preserved:
+
+
+Another feature of template literals is that they allow you to embed JavaScript expressions directly within the string, like in this example:
+
+	const song = "Bohemian Rhapsody";
+	const score = 9.5;
+	const highestScore = 10;
+	const output = `One of my favorite songs is "${song}". I rated it ${
+	  (score / highestScore) * 100
+	}%.`;
+	console.log(output); 
+
+note:  Template literals are particularly useful when you need to include variables or expressions in strings, format complex strings, or work with multiline text. They are more concise and readable compared to traditional string concatenation.
+
+
+ 		How Can You Find the Position of a Substring in a String?
+---------------------------------------------------------------------------------------------------------
+
+
+	let sentence = "JavaScript is awesome!";
+	let position = sentence.indexOf("awesome!");
+	console.log(position); // 14
+
+
+
+
+

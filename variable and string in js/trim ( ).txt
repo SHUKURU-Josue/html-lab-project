@@ -1,0 +1,10 @@
+When working with strings in JavaScript, it's common to encounter unwanted whitespace at the beginning or end of a string. Whitespace can interfere with operations like comparison, storage, or display, which is why it's important to know how to remove it efficiently.
+
+ trim(), trimStart(), and trimEnd()
+--------------------------------------
+	let message = "   Hello!   ";
+	console.log(message); // "   Hello!   "
+	let trimmedMessage = message.trim();
+	console.log(trimmedMessage);  // "Hello!"
+
+

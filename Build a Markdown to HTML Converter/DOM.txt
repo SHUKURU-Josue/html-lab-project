@@ -1,0 +1,28 @@
+DOM stands for Document Object Model.
+What is the DOM?
+The DOM is a programming interface for web documents. It represents the structure of an HTML or XML document as a tree of objects that can be manipulated with JavaScript.
+Key Points:
+
+Document: The web page itself
+Object: Every element (like <div>, <p>, <button>) is treated as an object
+Model: The structure/representation of how these objects are organized
+
+Simple Example:
+html<!DOCTYPE html>
+<html>
+  <head>
+    <title>My Page</title>
+  </head>
+  <body>
+    <h1>Hello World</h1>
+    <p>This is a paragraph.</p>
+  </body>
+</html>
+The DOM turns this into a tree structure where JavaScript can:
+
+Access elements: document.querySelector('h1')
+Change content: element.textContent = "New text"
+Add/remove elements: element.appendChild(newElement)
+Change styles: element.style.color = "red"
+
+The DOM is what makes web pages interactive and dynamic! 🌐

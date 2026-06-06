@@ -1,0 +1,7 @@
+This handy tool provides a variety of methods that make it easier to perform advanced calculations and manipulate numbers. Let's explore these methods and see how they can simplify your coding experience.
+
+The Math.random() method generates a random floating-point number between 0 (inclusive) and 1 (exclusive). This means the possible output can be 0, but it will never actually reach 1. Here is an example working with the Math.random() method:
+
+  example:	
+	const randomNum = Math.random();  
+        console.log(randomNum);// any number between 0 and 1 – 0 inclusive and 1 exclusive
